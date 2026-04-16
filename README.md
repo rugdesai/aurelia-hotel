@@ -1,4 +1,4 @@
-# 🏨 Aurelia Grand Hotel — Management System
+# Aurelia Grand Hotel — Management System
 
 > Week 10 Mini Project | JavaFX Desktop Application + Web Preview
 
@@ -6,18 +6,18 @@ A full-featured **Hotel Management Application** built with JavaFX for the deskt
 
 ---
 
-## ✨ Features
+## eatures
 
 | Module | Description |
 |--------|-------------|
-| 🏠 **Dashboard** | Live stats (available / occupied / maintenance / revenue) + room grid overview |
-| 🛏 **Rooms** | Add rooms, filter by status, view all details with styled cards |
-| 📋 **Reservations** | Book rooms with full guest info + auto price calculation |
-| 🚪 **Checkout** | One-click checkout from table or by booking ID |
+| **Dashboard** | Live stats (available / occupied / maintenance / revenue) + room grid overview |
+| **Rooms** | Add rooms, filter by status, view all details with styled cards |
+| **Reservations** | Book rooms with full guest info + auto price calculation |
+| **Checkout** | One-click checkout from table or by booking ID |
 
 ---
 
-## 🎨 UI Design
+## UI Design
 
 The UI follows a **retro-playful bold aesthetic**:
 
@@ -28,7 +28,7 @@ The UI follows a **retro-playful bold aesthetic**:
 
 ---
 
-## 🚀 Running the Project
+## Running the Project
 
 ### Web Preview (instant — no install needed)
 Just open `index.html` in any browser.
@@ -50,7 +50,7 @@ mvn javafx:run
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 aurelia-hotel/
@@ -83,7 +83,7 @@ aurelia-hotel/
 
 ---
 
-## 📐 Architecture
+## Architecture
 
 ```
 HotelApp (JavaFX Application)
@@ -103,7 +103,7 @@ HotelDataStore (Singleton)
 
 ---
 
-## 🧪 Design Patterns Used
+## Design Patterns Used
 
 - **Singleton** — `HotelDataStore` ensures a single shared data source
 - **MVC** — Models (`Room`, `Guest`, `Booking`) separated from Views
@@ -111,13 +111,13 @@ HotelDataStore (Singleton)
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 > Open `index.html` in your browser for a live interactive preview.
 
 ---
 
-## 👨‍💻 Tech Stack
+## 👨Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -129,7 +129,3 @@ HotelDataStore (Singleton)
 | Fonts | Archivo Black, Syne, DM Sans |
 
 ---
-
-## 📝 License
-
-MIT — free to use for academic and personal projects.
