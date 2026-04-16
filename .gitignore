@@ -1,0 +1,23 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# JavaFX build artifacts
+*.cache
+dependency-reduced-pom.xml
+
+# Logs
+*.log
+logs/
